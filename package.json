@@ -53,5 +53,8 @@
   "homepage": "https://forgemesh.io/shopscout",
   "publishConfig": {
     "access": "public"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
   }
 }
